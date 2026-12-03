@@ -14,9 +14,6 @@ Computer Engineering @ ITU. I build ML systems for competitions and production: 
 ## 🔧 More public work
 
 - [**rag-poisoning-pipeline**](https://github.com/abozten/rag-poisoning-pipeline): RAG demo for poisoning experiments (multilingual-e5, ChromaDB, Gemma 3 via Ollama)
-- [**vertigohiringdemonew**](https://github.com/abozten/vertigohiringdemonew): Wheel-of-fortune game in Unity 6 (uGUI, DOTween, ScriptableObjects)
-- [**air-quality-platform**](https://github.com/abozten/air-quality-platform): Full-stack real-time air-quality ingestion and map dashboard
-- [**BLG317E2024Understat**](https://github.com/abozten/BLG317E2024Understat): Football analytics web dashboard
 
 ## 🔒 Private work
 
